@@ -27,6 +27,7 @@ public class RegisterController {
         var user = new AuthUser(data);
         repository.save(user);
         var userProfile = new UserProfile(data);
+        userProfile.setAuthUser(user);
         userProfileRepository.save(userProfile);
         return ResponseEntity.ok().build();
     }
