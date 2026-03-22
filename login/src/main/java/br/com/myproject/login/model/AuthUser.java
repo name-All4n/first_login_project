@@ -28,4 +28,10 @@ public class AuthUser {
         this.password = data.password();
         this.active = true;
     }
+
+    public AuthUser(String email, String password) {
+        this.email = email;
+        this.password = password; // Aqui você passará a senha já criptografada
+        this.active = true;
+    }
 }
